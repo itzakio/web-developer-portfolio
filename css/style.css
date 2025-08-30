@@ -24,6 +24,7 @@
     border-radius: 5px;
     color: #ffffff;
     padding: 18px 35px;
+    cursor: pointer;
 }
 .btn-secondary{
     border: 3px solid #328E6E;
@@ -32,6 +33,7 @@
     border-radius: 5px;
     color: #328E6E;
     padding: 15px 32px;
+    cursor: pointer;
 }
 .section-title{
     font-size: 35px;
